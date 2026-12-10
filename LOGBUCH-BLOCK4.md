@@ -1,0 +1,15 @@
+# LOGBUCH – Block 4 (Mein Business)
+
+Eigenes Logbuch, damit es keine Konflikte mit Block 3 (parallel) gibt. Zeiten in MEZ. Branch: `claude/block4-business` (Basis `c2b75e1`).
+Push zu GitHub nicht möglich (403) → Stand liegt in `/mnt/project-files/jivo-business/block4/` und `block4.bundle`.
+
+## 11.12.2026, 00:30 – Webseite und Angebote
+- Erledigt: `website/` (Next.js 16, statischer Export, mobil zuerst, keine externen Ressourcen, `noindex`), Kontaktformular als Platzhalter ohne Versand, Impressum/Datenschutz als Gliederung mit Hinweis „muss rechtlich geprüft werden“, Fallstudie nur als „[Fallstudie folgt nach Freigabe]“. 20 Tests grün (inkl. automatischer Prüfung der festen Grenzen). Screenshots 390 px und Desktop in `website/screenshots/`.
+- Erledigt: `docs/ANGEBOTE.md` mit Paketen, Preisherleitung, Angebotsvorlage und Prozess-Check-Fragenkatalog.
+- Entscheidungen:
+  - Kalkulationssatz 70 €/h, nach außen nur Festpreise (Abgrenzung zu Wettbewerbern ohne Preise).
+  - Prozess-Check 390 € (bei Auftrag ab 1.500 € angerechnet), Automatisierung ab 490 € (S/M/L 490/990/1.900 €), Web-App ab 2.900 €, Betreuung 49/99/179 €/Monat.
+  - Ausbildungsbetrieb wird auf der Webseite nicht genannt (Empfehlung aus Recherche Thema 4/5); nur „angehender Fachinformatiker“.
+  - Kein Tailwind, keine Google Fonts: Systemschrift, eigenes CSS → schnell und ohne Datenschutzthema.
+  - Playwright nicht als Abhängigkeit (großer Download); Anleitung in README.
+- Als Nächstes: `docs/MARKETING.md`.
