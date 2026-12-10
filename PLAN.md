@@ -9,12 +9,12 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 - Entscheidungen ohne Rückfrage treffen und im Logbuch begründen.
 - Alles auf Deutsch, Recherche in eigenen Worten mit Quellenlink und Abrufdatum.
 
-## Block 1 – Recherche (`docs/recherche/`)
+## Block 1 – Recherche (`docs/recherche/`) – ERLEDIGT 11.12.2026
 - [x] 1. `01-zeitfresser-maklerbuero.md` – zeitfressende Abläufe und wo Automatisierung/KI hilft
 - [x] 2. `02-onoffice-funktionen-luecken.md` – Prozessmanager, Anfragenmanager, Marketplace, API, Lücken
 - [x] 3. `03-wettbewerber.md` – Agenturen, Freelancer, Marketplace-Tools, KI-Tools: Leistungen, Preise, Positionierung
 - [x] 4. `04-marketing-b2b.md` – Webseite, LinkedIn, Instagram, Google-Profil, Empfehlungen, Fallstudien
-- [ ] 5. `05-rechtliches.md` – Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, Haftung/Versicherung (keine Rechtsberatung)
+- [x] 5. `05-rechtliches.md` – Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, Haftung/Versicherung (keine Rechtsberatung)
 
 ## Block 2 – Ideen und Bewertung (`docs/IDEEN.md`)
 - [ ] ≥ 20 Ideen für BEG (Problem, Lösung, Tools/Zugänge, Aufwand, Zeitersparnis/Monat, Risiken/Datenschutz)

@@ -32,3 +32,9 @@ Zeiten in deutscher Zeit (MEZ).
 - Erledigt: Recherche Thema 4 (Marketing) in `docs/recherche/04-marketing-b2b.md`.
 - Erkenntnis: Empfehlungen + Fallstudie + Preistransparenz vor Reichweite; LinkedIn mit wenig Aufwand, Instagram nur Zweitverwertung; Google-Profil als Einzugsgebiet ohne Adresse, Bewertungen ohne Anreize/Filter.
 - Als Nächstes: Thema 5 (Rechtliches).
+
+## 11.12.2026, 00:06
+- Erledigt: Recherche Thema 5 (Rechtliches) in `docs/recherche/05-rechtliches.md` und Übersicht `docs/recherche/README.md` mit Querschnitts-Erkenntnissen und Design-Regeln für Block 2/3.
+- **Block 1 (Recherche) ist abgeschlossen.**
+- Offen/Blocker: Push zu GitHub weiterhin 403; aktueller Stand liegt als Git-Bundle und Dateikopie in `/mnt/project-files/jivo-business/`.
+- Als Nächstes: Block 2 (`docs/IDEEN.md`) in einer neuen Arbeitssitzung – vorher dieses Logbuch und `docs/recherche/README.md` lesen.
