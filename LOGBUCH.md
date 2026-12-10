@@ -21,3 +21,9 @@ Zeiten in deutscher Zeit (MEZ).
 - Erkenntnis: Keine offizielle onOffice-App in Make; Weg ist Prozessmanager-Webhook → Make → API. CoMakler (Marketplace) überschneidet sich mit dem Unterlagen-Scan.
 - Annahme: BEG-Version von onOffice unbekannt, als offene Frage notiert.
 - Als Nächstes: Thema 3 (Wettbewerber).
+
+## 11.12.2026, 00:02
+- Erledigt: Recherche Thema 3 (Wettbewerber) in `docs/recherche/03-wettbewerber.md`.
+- Erkenntnis: Makler-Spezialisten (InnoBrain, PropCon, onOffice Consulting) nennen keine Preise; Anker für Pakete: KMU-Automatisierer mit Setup ab 500/1.500/5.000 € + Wartung 79–199 €/Monat. CoMakler ist direkter Wettbewerber zum Unterlagen-Scan.
+- Hinweis: Eine gefundene „Preisübersicht Maklersoftware“ betraf Versicherungsmakler-Software und wurde bewusst nicht verwendet.
+- Als Nächstes: Thema 4 (Marketing).
