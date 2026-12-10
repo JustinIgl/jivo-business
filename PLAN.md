@@ -26,15 +26,16 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 - [x] Top 3 Ideen als lauffähige Prototypen: `objekt-status-dashboard` (inkl. HV-Eskalation und § 87), `eigentuemer-bericht` (inkl. Make-Blueprint-Entwurf), `notar-datenblatt`
 - [x] je: Start mit einem Befehl, nur Mock-Daten, Tests (54/27/42), deutsche README, Screenshots 390 px + Desktop – Übersicht in `prototypen/README.md`
 
-## Block 4 – Business
-- [ ] `website/` – Next.js-Webseite (nicht deployen), BEG nur als „[Fallstudie folgt nach Freigabe]“
-- [ ] `docs/MARKETING.md` – Positionierung, Zielgruppe, 3 Slogans, 4-Wochen-Plan LinkedIn/Instagram, Google-Profil, Empfehlungen
-- [ ] `docs/ANGEBOTE.md` – Pakete mit Preisrahmen, Angebotsvorlage, Prozess-Check-Fragenkatalog
-- [ ] `docs/NAMEN.md` – 15 Namen inkl. „Jivo Automation“, Hinweis Domain/DPMA/EUIPO
-- [ ] `docs/FAHRPLAN.md` – 90-Tage-Plan neben Ausbildung und IHK-Prüfung
+## Block 4 – Business – ERLEDIGT 11.12.2026
+- [x] `website/` – Next.js-Webseite (nicht deployen), BEG nur als „[Fallstudie folgt nach Freigabe]“
+- [x] `docs/MARKETING.md` – Positionierung, Zielgruppe, 3 Slogans, 4-Wochen-Plan LinkedIn/Instagram, Google-Profil, Empfehlungen
+- [x] `docs/ANGEBOTE.md` – Pakete mit Preisrahmen, Angebotsvorlage, Prozess-Check-Fragenkatalog
+- [x] `docs/NAMEN.md` – 15 Namen inkl. „Jivo Automation“, Hinweis Domain/DPMA/EUIPO
+- [x] `docs/FAHRPLAN.md` – 90-Tage-Plan neben Ausbildung und IHK-Prüfung
 
-## Block 5 – `MORGEN.md`
-- [ ] Erledigtes, 5 Erkenntnisse, Top-Ideen, was zuerst anschauen, Entscheidungen, offene Fragen
+## Block 5 – `MORGEN.md` – ERLEDIGT 11.12.2026
+- [x] Blöcke 1–4 auf `claude/nacht-gesamt` zusammengeführt, Tests geprüft
+- [x] Erledigtes, 5 Erkenntnisse, Top-Ideen, was zuerst anschauen, Entscheidungen, offene Fragen
 
 ## Feste Grenzen
 Nichts veröffentlichen/deployen/posten/versenden · keine Konten, Käufe, Domains · keine echten Zugangs-, Kunden- oder Personendaten · Repository „unterlagen-scan“ nicht anfassen · keine BEG-Inhalte in Webseite/Marketing · nichts kopieren, was die Lizenz nicht erlaubt.
