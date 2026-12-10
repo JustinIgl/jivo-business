@@ -1,0 +1,39 @@
+# PLAN – Nachtschicht „Jivo Automation“
+
+Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere Arbeit abnehmen und das eigene Business (Arbeitstitel „Jivo Automation“) für weitere Makler und KMU aufbauen.
+
+## Arbeitsweise
+- Blöcke strikt nacheinander: erst Recherche, dann Ideen, dann Umsetzung, dann Business, dann Morgen-Bericht.
+- Nach jedem abgeschlossenen Schritt: Eintrag in `LOGBUCH.md`, Commit mit deutscher Nachricht, Push.
+- Bei Unterbrechung: zuerst `LOGBUCH.md` und `PLAN.md` lesen, beim ersten offenen Punkt weitermachen.
+- Entscheidungen ohne Rückfrage treffen und im Logbuch begründen.
+- Alles auf Deutsch, Recherche in eigenen Worten mit Quellenlink und Abrufdatum.
+
+## Block 1 – Recherche (`docs/recherche/`)
+- [ ] 1. `01-zeitfresser-maklerbuero.md` – zeitfressende Abläufe und wo Automatisierung/KI hilft
+- [ ] 2. `02-onoffice-funktionen-luecken.md` – Prozessmanager, Anfragenmanager, Marketplace, API, Lücken
+- [ ] 3. `03-wettbewerber.md` – Agenturen, Freelancer, Marketplace-Tools, KI-Tools: Leistungen, Preise, Positionierung
+- [ ] 4. `04-marketing-b2b.md` – Webseite, LinkedIn, Instagram, Google-Profil, Empfehlungen, Fallstudien
+- [ ] 5. `05-rechtliches.md` – Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, Haftung/Versicherung (keine Rechtsberatung)
+
+## Block 2 – Ideen und Bewertung (`docs/IDEEN.md`)
+- [ ] ≥ 20 Ideen für BEG (Problem, Lösung, Tools/Zugänge, Aufwand, Zeitersparnis/Monat, Risiken/Datenschutz)
+- [ ] Bewertungsmatrix Nutzen/Aufwand, Top 5 mit Begründung
+- [ ] 10 Produktideen für viele Makler
+
+## Block 3 – Prototypen (`prototypen/<name>/`)
+- [ ] Top 3 Ideen als lauffähige Prototypen (Next.js/TypeScript bzw. Make-Blueprint-JSON + Anleitung)
+- [ ] je: Start mit einem Befehl, nur Mock-Daten, Tests, deutsche README, Screenshots 390 px + Desktop
+
+## Block 4 – Business
+- [ ] `website/` – Next.js-Webseite (nicht deployen), BEG nur als „[Fallstudie folgt nach Freigabe]“
+- [ ] `docs/MARKETING.md` – Positionierung, Zielgruppe, 3 Slogans, 4-Wochen-Plan LinkedIn/Instagram, Google-Profil, Empfehlungen
+- [ ] `docs/ANGEBOTE.md` – Pakete mit Preisrahmen, Angebotsvorlage, Prozess-Check-Fragenkatalog
+- [ ] `docs/NAMEN.md` – 15 Namen inkl. „Jivo Automation“, Hinweis Domain/DPMA/EUIPO
+- [ ] `docs/FAHRPLAN.md` – 90-Tage-Plan neben Ausbildung und IHK-Prüfung
+
+## Block 5 – `MORGEN.md`
+- [ ] Erledigtes, 5 Erkenntnisse, Top-Ideen, was zuerst anschauen, Entscheidungen, offene Fragen
+
+## Feste Grenzen
+Nichts veröffentlichen/deployen/posten/versenden · keine Konten, Käufe, Domains · keine echten Zugangs-, Kunden- oder Personendaten · Repository „unterlagen-scan“ nicht anfassen · keine BEG-Inhalte in Webseite/Marketing · nichts kopieren, was die Lizenz nicht erlaubt.
