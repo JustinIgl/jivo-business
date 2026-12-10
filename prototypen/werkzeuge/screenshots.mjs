@@ -41,7 +41,7 @@ try {
         await seite.click(`[data-screenshot="${aktion}"]`);
         await seite.waitForTimeout(300);
       }
-      const name = (pfad === "/" ? "start" : pfad.replace(/^\//, "").replace(/[/?=&]+/g, "-")) + (aktion ? `-${aktion}` : "");
+      const name = (pfad === "/" ? "start" : pfad.replace(/^\/\??/, "").replace(/[/?=&]+/g, "-")) + (aktion ? `-${aktion}` : "");
       const datei = path.join(ziel, `${name}-${g.name}.png`);
       await seite.screenshot({ path: datei, fullPage: true });
       console.log("gespeichert:", datei);

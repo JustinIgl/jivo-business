@@ -63,3 +63,12 @@ Zeiten in deutscher Zeit (MEZ).
 - Entscheidung: Keine KI im Standard. KI-Schnittstelle vorbereitet, Prompt enthält nur Zahlen/Themen (getestet). Datenschutz-Prüfung findet Interessentennamen, E-Mails, interne Notizen und Angebotsbeträge im Bericht; ein Make-Filter stoppt dann den Entwurf.
 - Hinweis: Modulnamen im Blueprint aus dem Make-Modulkatalog gelesen (nur lesend, nichts angelegt), Blueprint-Struktur gegen das Make-Schema validiert. onOffice-Feldnamen sind Annahmen → in der Anleitung als offen markiert.
 - Als Nächstes: Prototyp 3 (Notar-Datenblatt).
+
+## 11.12.2026, 01:20 – Block 3, Prototyp 3 (Notar-Datenblatt) und Abschluss Block 3
+- Erledigt: `prototypen/notar-datenblatt/`: Formular vorbefüllt aus Beispieldaten, Live-Prüfliste mit Sprung zum Feld, Datenblatt (druckbar/PDF über Browser), Mail-Entwurf an das Notariat mit Liste offener Punkte. Prüfregeln: Pflichtfelder, Minderjährigkeit am Termin, Steuer-ID (Prüfziffer ISO 7064 + Ziffernregeln), Miteigentumsanteil, Erwerbsanteile, Zwei-Wochen-Frist (nur Verbrauchervertrag), Inventar > 15 %, Übergabe vor Termin, Finanzierung, Grundschuld, Halbteilung Provision (§§ 656c/d BGB), Hinweise § 1365 BGB, § 12 WEG, Vermietung. 42 Tests grün, Screenshots 390 px + Desktop.
+- Entscheidung: Keine KI und keine Speicherung (Geburtsdaten, Steuer-IDs). Daten leben nur im Browser.
+- Entscheidung: Steuer-IDs in den Beispieldaten sind formal gültig berechnet, aber erfunden; im README vermerkt.
+- `prototypen/README.md` als Übersicht, `PLAN.md` Block 3 abgehakt.
+- **Block 3 (Prototypen) ist abgeschlossen.** Summe: 3 Prototypen, 123 Tests.
+- Offen/Blocker: Push zu GitHub weiterhin 403. Stand liegt als `block3.bundle` (Branch `claude/project-thread-2aaf9q`, baut auf Block 1+2 auf) und als Dateikopie in `/mnt/project-files/jivo-business/block3/`.
+- Als Nächstes: Zusammenführen mit Block 4 und Block 5 (`MORGEN.md`).

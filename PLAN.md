@@ -22,9 +22,9 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 - [x] 10 Produktideen für viele Makler
 - Top 3 für Block 3: P1 Objekt-Status-Dashboard (`prototypen/objekt-status-dashboard/`), P2 Eigentümer-Vermarktungsbericht (`prototypen/eigentuemer-bericht/`), P3 Notar-Datenblatt (`prototypen/notar-datenblatt/`) – Details in `docs/IDEEN.md` Abschnitt 5
 
-## Block 3 – Prototypen (`prototypen/<name>/`)
-- [ ] Top 3 Ideen als lauffähige Prototypen (Next.js/TypeScript bzw. Make-Blueprint-JSON + Anleitung)
-- [ ] je: Start mit einem Befehl, nur Mock-Daten, Tests, deutsche README, Screenshots 390 px + Desktop
+## Block 3 – Prototypen (`prototypen/<name>/`) – ERLEDIGT 11.12.2026
+- [x] Top 3 Ideen als lauffähige Prototypen: `objekt-status-dashboard` (inkl. HV-Eskalation und § 87), `eigentuemer-bericht` (inkl. Make-Blueprint-Entwurf), `notar-datenblatt`
+- [x] je: Start mit einem Befehl, nur Mock-Daten, Tests (54/27/42), deutsche README, Screenshots 390 px + Desktop – Übersicht in `prototypen/README.md`
 
 ## Block 4 – Business
 - [ ] `website/` – Next.js-Webseite (nicht deployen), BEG nur als „[Fallstudie folgt nach Freigabe]“
