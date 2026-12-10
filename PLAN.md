@@ -11,7 +11,7 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 
 ## Block 1 – Recherche (`docs/recherche/`)
 - [x] 1. `01-zeitfresser-maklerbuero.md` – zeitfressende Abläufe und wo Automatisierung/KI hilft
-- [ ] 2. `02-onoffice-funktionen-luecken.md` – Prozessmanager, Anfragenmanager, Marketplace, API, Lücken
+- [x] 2. `02-onoffice-funktionen-luecken.md` – Prozessmanager, Anfragenmanager, Marketplace, API, Lücken
 - [ ] 3. `03-wettbewerber.md` – Agenturen, Freelancer, Marketplace-Tools, KI-Tools: Leistungen, Preise, Positionierung
 - [ ] 4. `04-marketing-b2b.md` – Webseite, LinkedIn, Instagram, Google-Profil, Empfehlungen, Fallstudien
 - [ ] 5. `05-rechtliches.md` – Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, Haftung/Versicherung (keine Rechtsberatung)

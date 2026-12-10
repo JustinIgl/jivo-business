@@ -15,3 +15,9 @@ Zeiten in deutscher Zeit (MEZ).
 - Hinweis: Viele Zeitangaben aus Branchenblogs sind Autorenschätzungen und so gekennzeichnet.
 - Push weiterhin nicht möglich (403), Kopie in `/mnt/project-files/jivo-business/` aktualisiert.
 - Als Nächstes: Thema 2 (onOffice).
+
+## 11.12.2026, 00:00
+- Erledigt: Recherche Thema 2 (onOffice) in `docs/recherche/02-onoffice-funktionen-luecken.md`.
+- Erkenntnis: Keine offizielle onOffice-App in Make; Weg ist Prozessmanager-Webhook → Make → API. CoMakler (Marketplace) überschneidet sich mit dem Unterlagen-Scan.
+- Annahme: BEG-Version von onOffice unbekannt, als offene Frage notiert.
+- Als Nächstes: Thema 3 (Wettbewerber).
