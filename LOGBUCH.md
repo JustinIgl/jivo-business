@@ -27,3 +27,8 @@ Zeiten in deutscher Zeit (MEZ).
 - Erkenntnis: Makler-Spezialisten (InnoBrain, PropCon, onOffice Consulting) nennen keine Preise; Anker für Pakete: KMU-Automatisierer mit Setup ab 500/1.500/5.000 € + Wartung 79–199 €/Monat. CoMakler ist direkter Wettbewerber zum Unterlagen-Scan.
 - Hinweis: Eine gefundene „Preisübersicht Maklersoftware“ betraf Versicherungsmakler-Software und wurde bewusst nicht verwendet.
 - Als Nächstes: Thema 4 (Marketing).
+
+## 11.12.2026, 00:04
+- Erledigt: Recherche Thema 4 (Marketing) in `docs/recherche/04-marketing-b2b.md`.
+- Erkenntnis: Empfehlungen + Fallstudie + Preistransparenz vor Reichweite; LinkedIn mit wenig Aufwand, Instagram nur Zweitverwertung; Google-Profil als Einzugsgebiet ohne Adresse, Bewertungen ohne Anreize/Filter.
+- Als Nächstes: Thema 5 (Rechtliches).
