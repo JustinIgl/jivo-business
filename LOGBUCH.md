@@ -56,3 +56,10 @@ Zeiten in deutscher Zeit (MEZ).
 - Entscheidung: Gemeinsames Screenshot-Skript `prototypen/werkzeuge/screenshots.mjs` (Playwright) für alle Prototypen.
 - Ablage: Arbeitsbranch `claude/project-thread-2aaf9q` (aufbauend auf `claude/project-thread-bttv7o`). Weil Block 4 parallel läuft, spiegele ich nach `/mnt/project-files/jivo-business/block3/` und `block3.bundle`, nicht nach `repo/`, damit sich die Threads nichts überschreiben.
 - Als Nächstes: Prototyp 2 (Eigentümer-Bericht).
+
+## 11.12.2026, 00:55 – Block 3, Prototyp 2 (Eigentümer-Wochenbericht)
+- Erledigt: `prototypen/eigentuemer-bericht/`: Berichtsgenerator (Kennzahlen Woche/Vorwoche/seit Start, Kanäle, Feedback-Themen, Textbausteine, HTML- und Text-Mail), Vorschau-App (Next.js) mit Wochenauswahl und Feld für den persönlichen Satz, Schnittstelle `POST /api/bericht` für Make, Make-Blueprint-Entwurf + Anleitung. 27 Tests grün, Screenshots 390 px + Desktop.
+- Entscheidung: Make liest onOffice und legt den Entwurf an, die Berichtslogik liegt in einem kleinen, testbaren Dienst (statt komplexer Text-Templates in Make). Nur Entwurf, kein Versand.
+- Entscheidung: Keine KI im Standard. KI-Schnittstelle vorbereitet, Prompt enthält nur Zahlen/Themen (getestet). Datenschutz-Prüfung findet Interessentennamen, E-Mails, interne Notizen und Angebotsbeträge im Bericht; ein Make-Filter stoppt dann den Entwurf.
+- Hinweis: Modulnamen im Blueprint aus dem Make-Modulkatalog gelesen (nur lesend, nichts angelegt), Blueprint-Struktur gegen das Make-Schema validiert. onOffice-Feldnamen sind Annahmen → in der Anleitung als offen markiert.
+- Als Nächstes: Prototyp 3 (Notar-Datenblatt).

@@ -1,0 +1,390 @@
+{
+  "objekt": {
+    "id": "obj-01",
+    "objektNr": "DEMO-101",
+    "titel": "3-Zimmer-Wohnung mit Südbalkon",
+    "ort": "Musterstadt (erfunden)",
+    "angebotspreis": 289000,
+    "onlineSeit": "2026-11-02",
+    "eigentuemer": {
+      "anrede": "Frau",
+      "nachname": "Mustermann",
+      "email": "eigentuemerin@example.org"
+    },
+    "makler": {
+      "name": "Alex Beispiel",
+      "telefon": "01234 567890 (Beispiel)",
+      "email": "makler@example.org"
+    }
+  },
+  "aktivitaeten": [
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-03",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Lena Sommerfeld",
+        "email": "lena.sommerfeld@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-03",
+      "interessent": {
+        "name": "Lena Sommerfeld",
+        "email": "lena.sommerfeld@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-05",
+      "kanal": "Website",
+      "interessent": {
+        "name": "Tom Winterberg",
+        "email": "tom.winterberg@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-05",
+      "interessent": {
+        "name": "Tom Winterberg",
+        "email": "tom.winterberg@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-10",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Mira Kranich",
+        "email": "mira.kranich@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-10",
+      "interessent": {
+        "name": "Mira Kranich",
+        "email": "mira.kranich@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-12",
+      "kanal": "Website",
+      "interessent": {
+        "name": "Jonas Lindgruen",
+        "email": "jonas.lindgruen@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-12",
+      "interessent": {
+        "name": "Jonas Lindgruen",
+        "email": "jonas.lindgruen@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-17",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Sara Feldkamp",
+        "email": "sara.feldkamp@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-17",
+      "interessent": {
+        "name": "Sara Feldkamp",
+        "email": "sara.feldkamp@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-19",
+      "kanal": "Website",
+      "interessent": {
+        "name": "Paul Brunnhuber",
+        "email": "paul.brunnhuber@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-19",
+      "interessent": {
+        "name": "Paul Brunnhuber",
+        "email": "paul.brunnhuber@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-23",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Nina Wolkenstein",
+        "email": "nina.wolkenstein@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-23",
+      "interessent": {
+        "name": "Nina Wolkenstein",
+        "email": "nina.wolkenstein@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-24",
+      "kanal": "Immowelt",
+      "interessent": {
+        "name": "Ben Kastanie",
+        "email": "ben.kastanie@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-24",
+      "interessent": {
+        "name": "Ben Kastanie",
+        "email": "ben.kastanie@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-26",
+      "kanal": "Website",
+      "interessent": {
+        "name": "Lea Morgentau",
+        "email": "lea.morgentau@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-26",
+      "interessent": {
+        "name": "Lea Morgentau",
+        "email": "lea.morgentau@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-28",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Finn Ahornblatt",
+        "email": "finn.ahornblatt@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-28",
+      "interessent": {
+        "name": "Finn Ahornblatt",
+        "email": "finn.ahornblatt@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-11-30",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Ida Sonnwend",
+        "email": "ida.sonnwend@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-11-30",
+      "interessent": {
+        "name": "Ida Sonnwend",
+        "email": "ida.sonnwend@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-12-01",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Emil Talgrund",
+        "email": "emil.talgrund@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-12-01",
+      "interessent": {
+        "name": "Emil Talgrund",
+        "email": "emil.talgrund@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-12-01",
+      "kanal": "Website",
+      "interessent": {
+        "name": "Lena Sommerfeld",
+        "email": "lena.sommerfeld@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-12-01",
+      "interessent": {
+        "name": "Lena Sommerfeld",
+        "email": "lena.sommerfeld@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-12-02",
+      "kanal": "Immowelt",
+      "interessent": {
+        "name": "Tom Winterberg",
+        "email": "tom.winterberg@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-12-02",
+      "interessent": {
+        "name": "Tom Winterberg",
+        "email": "tom.winterberg@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-12-04",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Mira Kranich",
+        "email": "mira.kranich@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-12-04",
+      "interessent": {
+        "name": "Mira Kranich",
+        "email": "mira.kranich@example.org"
+      }
+    },
+    {
+      "typ": "anfrage",
+      "datum": "2026-12-05",
+      "kanal": "ImmoScout24",
+      "interessent": {
+        "name": "Jonas Lindgruen",
+        "email": "jonas.lindgruen@example.org"
+      }
+    },
+    {
+      "typ": "expose",
+      "datum": "2026-12-05",
+      "interessent": {
+        "name": "Jonas Lindgruen",
+        "email": "jonas.lindgruen@example.org"
+      }
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-11-27",
+      "status": "durchgefuehrt",
+      "interessent": {
+        "name": "Nina Wolkenstein",
+        "email": "nina.wolkenstein@example.org"
+      },
+      "feedback": {
+        "stimmung": "neutral",
+        "gefallen": [
+          "Lage"
+        ],
+        "bedenken": [
+          "Hausgeld"
+        ]
+      }
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-12-02",
+      "status": "durchgefuehrt",
+      "interessent": {
+        "name": "Ben Kastanie",
+        "email": "ben.kastanie@example.org"
+      },
+      "feedback": {
+        "stimmung": "positiv",
+        "gefallen": [
+          "Balkon",
+          "Lage",
+          "Helligkeit"
+        ],
+        "bedenken": [
+          "Hausgeld"
+        ],
+        "interneNotiz": "Herr Winterberg will Finanzierung bis Freitag klären"
+      }
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-12-04",
+      "status": "durchgefuehrt",
+      "interessent": {
+        "name": "Lea Morgentau",
+        "email": "lea.morgentau@example.org"
+      },
+      "feedback": {
+        "stimmung": "positiv",
+        "gefallen": [
+          "Balkon",
+          "Grundriss"
+        ],
+        "bedenken": [
+          "Hausgeld",
+          "Kein Aufzug"
+        ]
+      }
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-12-05",
+      "status": "abgesagt",
+      "interessent": {
+        "name": "Finn Ahornblatt",
+        "email": "finn.ahornblatt@example.org"
+      }
+    },
+    {
+      "typ": "angebot",
+      "datum": "2026-12-05",
+      "interessent": {
+        "name": "Ben Kastanie",
+        "email": "ben.kastanie@example.org"
+      },
+      "betrag": 275000
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-12-08",
+      "status": "geplant",
+      "interessent": {
+        "name": "Ida Sonnwend",
+        "email": "ida.sonnwend@example.org"
+      }
+    },
+    {
+      "typ": "besichtigung",
+      "datum": "2026-12-10",
+      "status": "geplant",
+      "interessent": {
+        "name": "Emil Talgrund",
+        "email": "emil.talgrund@example.org"
+      }
+    }
+  ],
+  "woche": "2026-11-30"
+}

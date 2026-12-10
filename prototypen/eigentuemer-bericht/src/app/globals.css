@@ -1,0 +1,58 @@
+:root {
+  --blau: #16324f; --blau-hell: #e8eef5; --text: #1c2430; --grau: #5b6675; --linie: #dde3ea; --hinter: #f6f8fa;
+  --rot: #c62828; --gruen: #2e7d32; --gelb-hell: #fff3cd; --radius: 10px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--hinter); font-size: 15px; line-height: 1.45; }
+a { color: inherit; }
+.kopf { background: var(--blau); color: #fff; }
+.kopf-innen { max-width: 960px; margin: 0 auto; padding: 14px 16px; }
+.kopf-titel { font-weight: 700; font-size: 18px; text-decoration: none; }
+.kopf-unter { font-size: 12px; opacity: 0.8; }
+.demo-hinweis { background: var(--gelb-hell); color: #6b5200; font-size: 12px; text-align: center; padding: 4px 8px; }
+.inhalt { max-width: 960px; margin: 0 auto; padding: 16px; }
+.seitentitel { font-size: 22px; margin: 8px 0 6px; }
+.einleitung { color: var(--grau); margin-top: 0; }
+.klein { font-size: 13px; color: var(--grau); }
+.zurueck { display: inline-block; font-size: 14px; color: var(--blau); text-decoration: none; }
+
+.objekte { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.objekt { background: #fff; border-radius: var(--radius); padding: 14px; }
+.objekt-kopf { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.objekt-titel { font-weight: 700; color: var(--blau); }
+.knopf { background: var(--blau); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 14px; white-space: nowrap; }
+.zahlen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 0; }
+.zahlen div { background: var(--blau-hell); border-radius: 8px; padding: 8px; }
+.zahlen dt { font-size: 11px; color: var(--grau); text-transform: uppercase; letter-spacing: 0.03em; }
+.zahlen dd { margin: 2px 0 0; font-size: 20px; font-weight: 700; }
+.trend { font-size: 12px; font-weight: 600; margin-left: 4px; }
+.trend.plus { color: var(--gruen); } .trend.minus { color: var(--rot); } .trend.gleich { color: var(--grau); }
+
+.wochen { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
+.wochen a { text-decoration: none; padding: 6px 10px; border-radius: 999px; background: #fff; border: 1px solid var(--linie); font-size: 13px; }
+.wochen a.aktiv { background: var(--blau); color: #fff; border-color: var(--blau); }
+
+.karte { background: #fff; border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+.kopfdaten { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0 0 10px; }
+.kopfdaten dt { color: var(--grau); font-size: 13px; }
+.kopfdaten dd { margin: 0; overflow-wrap: anywhere; }
+.warnungen { margin: 0 0 10px; padding: 10px 10px 10px 28px; background: var(--gelb-hell); border-radius: 8px; color: #6b5200; }
+.ok { margin: 0 0 10px; padding: 10px; background: #e8f5e9; border-radius: 8px; color: var(--gruen); }
+.satz label { display: block; font-size: 13px; color: var(--grau); margin-bottom: 4px; }
+.satz-zeile { display: flex; gap: 8px; }
+.satz input { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--linie); border-radius: 8px; font: inherit; }
+.satz button, .reiter button { font: inherit; border: 1px solid var(--blau); background: var(--blau); color: #fff; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+
+.vorschau { background: #fff; border-radius: var(--radius); padding: 14px; }
+.reiter { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+.reiter button { background: #fff; color: var(--blau); font-size: 14px; padding: 6px 12px; }
+.reiter button.aktiv { background: var(--blau); color: #fff; }
+.reiter .kopieren { margin-left: auto; border-color: var(--linie); color: var(--text); }
+.mail-rahmen { width: 100%; height: 900px; border: 1px solid var(--linie); border-radius: 8px; background: #fff; }
+.text-ansicht { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: var(--hinter); padding: 12px; border-radius: 8px; margin: 0; }
+
+@media (max-width: 520px) {
+  .zahlen { grid-template-columns: repeat(2, 1fr); }
+  .satz-zeile { flex-direction: column; }
+}
