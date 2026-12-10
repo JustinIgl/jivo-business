@@ -47,3 +47,12 @@ Zeiten in deutscher Zeit (MEZ).
 - Grenze beachtet: Ideen zum Unterlagen-Scan (WEG-Protokoll-Radar, Lese-Schnittstelle) nur als Text-Konzept.
 - Push weiterhin nicht möglich (403); Stand nach `/mnt/project-files/jivo-business/` gespiegelt.
 - Als Nächstes: Block 3 (Prototypen) in neuer Arbeitssitzung – vorher `docs/IDEEN.md` Abschnitt 5 lesen.
+
+## 11.12.2026, 00:35 – Block 3, Prototyp 1 (Objekt-Status mit Fristen-Wächter)
+- Erledigt: `prototypen/objekt-status-dashboard/` (Next.js 16, TypeScript): Übersicht mit Ampeln je Bereich (Unterlagen, Pflichtangaben, Vermarktung, Finanzierung, Notar), Objekt-Detail mit offenen Punkten und „nächstem Schritt“, Fristenliste über alle Objekte. Regeln: Grundbuchauszug > 3 Monate, Energieausweis-Ablauf, Zwei-Wochen-Frist Notarentwurf, Finanzierung, HV-Eskalation 7/14/21 Tage (Top 4), Pflichtangaben § 87 inkl. Kennwert-Typ und Klassen-Plausibilität (Top 5). 10 erfundene Objekte, 54 Tests grün, Screenshots 390 px + Desktop.
+- Erkenntnis: Das GEG heißt seit 29.07.2026 „Gebäudemodernisierungsgesetz“ (GModG), § 87 unverändert; zum 01.01.2027 sind Änderungen bei Energieausweisen angekündigt → im README als Prüfpunkt vermerkt.
+- Entscheidung: Zwei-Wochen-Frist (§ 17 Abs. 2a BeurkG) nur bei Verbraucherverträgen (Unternehmer ↔ Verbraucher) als Pflicht gewertet, bei privat ↔ privat nur Hinweis.
+- Entscheidung: Fester Demo-Stichtag 11.12.2026 (per `STICHTAG` änderbar), damit Beispieldaten und Screenshots stabil sind.
+- Entscheidung: Gemeinsames Screenshot-Skript `prototypen/werkzeuge/screenshots.mjs` (Playwright) für alle Prototypen.
+- Ablage: Arbeitsbranch `claude/project-thread-2aaf9q` (aufbauend auf `claude/project-thread-bttv7o`). Weil Block 4 parallel läuft, spiegele ich nach `/mnt/project-files/jivo-business/block3/` und `block3.bundle`, nicht nach `repo/`, damit sich die Threads nichts überschreiben.
+- Als Nächstes: Prototyp 2 (Eigentümer-Bericht).
