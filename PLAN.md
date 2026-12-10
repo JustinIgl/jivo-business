@@ -16,10 +16,11 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 - [x] 4. `04-marketing-b2b.md` – Webseite, LinkedIn, Instagram, Google-Profil, Empfehlungen, Fallstudien
 - [x] 5. `05-rechtliches.md` – Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, Haftung/Versicherung (keine Rechtsberatung)
 
-## Block 2 – Ideen und Bewertung (`docs/IDEEN.md`)
-- [ ] ≥ 20 Ideen für BEG (Problem, Lösung, Tools/Zugänge, Aufwand, Zeitersparnis/Monat, Risiken/Datenschutz)
-- [ ] Bewertungsmatrix Nutzen/Aufwand, Top 5 mit Begründung
-- [ ] 10 Produktideen für viele Makler
+## Block 2 – Ideen und Bewertung (`docs/IDEEN.md`) – ERLEDIGT 11.12.2026
+- [x] ≥ 20 Ideen für BEG (Problem, Lösung, Tools/Zugänge, Aufwand, Zeitersparnis/Monat, Risiken/Datenschutz) – 24 Ideen
+- [x] Bewertungsmatrix Nutzen/Aufwand, Top 5 mit Begründung
+- [x] 10 Produktideen für viele Makler
+- Top 3 für Block 3: P1 Objekt-Status-Dashboard (`prototypen/objekt-status-dashboard/`), P2 Eigentümer-Vermarktungsbericht (`prototypen/eigentuemer-bericht/`), P3 Notar-Datenblatt (`prototypen/notar-datenblatt/`) – Details in `docs/IDEEN.md` Abschnitt 5
 
 ## Block 3 – Prototypen (`prototypen/<name>/`)
 - [ ] Top 3 Ideen als lauffähige Prototypen (Next.js/TypeScript bzw. Make-Blueprint-JSON + Anleitung)

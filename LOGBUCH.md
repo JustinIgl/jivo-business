@@ -38,3 +38,12 @@ Zeiten in deutscher Zeit (MEZ).
 - **Block 1 (Recherche) ist abgeschlossen.**
 - Offen/Blocker: Push zu GitHub weiterhin 403; aktueller Stand liegt als Git-Bundle und Dateikopie in `/mnt/project-files/jivo-business/`.
 - Als Nächstes: Block 2 (`docs/IDEEN.md`) in einer neuen Arbeitssitzung – vorher dieses Logbuch und `docs/recherche/README.md` lesen.
+
+## 11.12.2026, 00:25 – Block 2 (Ideen und Bewertung)
+- Erledigt: `docs/IDEEN.md` mit 24 Ideen für BEG (je Problem, Lösung, „onOffice kann das schon?“, Tools/Zugänge, Aufwand, Zeitersparnis/Monat, Risiken/Datenschutz), Bewertungsmatrix (Priorität = 2×Nutzen − Aufwand − (Risiko−1)), Top 5, Top 3 für Prototypen, 10 Produktideen, Liste bewusst verworfener Ideen.
+- Annahmen (nicht bestätigt): BEG 2–5 Personen, ~10 aktive Objekte, ~3 Verkäufe, ~60 Anfragen, ~15 Besichtigungen pro Monat; onOffice-Version unbekannt. Alle Zeitangaben sind Schätzungen.
+- Entscheidung Top 5: 1 Objekt-Status-Dashboard mit Fristen-Wächter, 2 Eigentümer-Vermarktungsbericht, 3 Notar-Datenblatt, 4 Fristen-/Eskalationsstufe für die HV-Nachforderung, 5 Pflichtangaben-Check (§ 87 GEG). Rang 4 und 5 haben in der Formel gleich hohe Werte, sind aber klein und werden als Regeln in Prototyp 1 mitgebaut; reine onOffice-Prozessmanager-Konfigurationen (Bewertungsstrecke, Lead-Nachfassen) als „schnelle Gewinne“ statt Top 5 geführt.
+- Entscheidung Top 3 für Block 3: P1 `prototypen/objekt-status-dashboard/` (Next.js), P2 `prototypen/eigentuemer-bericht/` (Make-Blueprint-Entwurf + TS-Generator mit Vorschau), P3 `prototypen/notar-datenblatt/` (Next.js). Alle mit Mock-CRM-Adapter.
+- Grenze beachtet: Ideen zum Unterlagen-Scan (WEG-Protokoll-Radar, Lese-Schnittstelle) nur als Text-Konzept.
+- Push weiterhin nicht möglich (403); Stand nach `/mnt/project-files/jivo-business/` gespiegelt.
+- Als Nächstes: Block 3 (Prototypen) in neuer Arbeitssitzung – vorher `docs/IDEEN.md` Abschnitt 5 lesen.
