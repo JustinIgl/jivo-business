@@ -18,3 +18,8 @@ Push zu GitHub nicht möglich (403) → Stand liegt in `/mnt/project-files/jivo-
 - Erledigt: `docs/MARKETING.md` – Positionierung (mit ehrlichen Schwächen), Zielgruppe, 3 Slogans, 4-Wochen-Plan LinkedIn + Instagram mit Textentwürfen, Google-Profil (Einzugsgebiet ohne Adresse, Beschreibung, Bewertungsregeln), Empfehlungsprozess mit Vorlagen, Fallstudien-Vorbereitung, Kennzahlen.
 - Entscheidungen: Slogan-Empfehlung „Weniger Hinterhertelefonieren. Mehr Zeit für Kunden.“; Beiträge zeigen nur Prototypen mit Beispieldaten; Kundenprojekt erst nach Freigabe; 1 Beitrag/Woche statt mehr (Zeitbudget).
 - Als Nächstes: `docs/NAMEN.md`.
+
+## 11.12.2026, 00:55 – Namen
+- Erledigt: `docs/NAMEN.md` – 15 Vorschläge mit Bewertung, Prüf-Checkliste DPMA/EUIPO/Domain.
+- **Wichtiger Fund:** „JivoChat/JivoSite“ ist eine verbreitete Chat-Software mit deutscher Domain und eigenen Integrationen in Make und Zapier → hohes Verwechslungs-/Markenrisiko für „Jivo Automation“. Empfehlung: „Ablaufwerk“ oder „Klarlauf“ prüfen. „Taktwerk“ verworfen (Schweizer Softwarefirma gleichen Namens).
+- Als Nächstes: `docs/FAHRPLAN.md`.
