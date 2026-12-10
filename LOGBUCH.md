@@ -9,3 +9,9 @@ Zeiten in deutscher Zeit (MEZ).
 - Annahme/Umgehung: Ich committe lokal weiter und lege nach jedem Schritt eine vollständige Kopie samt Git-Bundle in den Projektordner `/mnt/project-files/jivo-business/` (bleibt erhalten). Für Justin morgen: GitHub unter https://claude.ai/connect-github verbinden bzw. die Claude-App auf dem Repo installieren, dann kann alles mit einem Push übernommen werden.
 - Entscheidung: Die Blöcke werden in getrennten Arbeitssitzungen erledigt (Block 1 zuerst). Jede Sitzung liest vorher dieses Logbuch.
 - Als Nächstes: Recherche Thema 1 (Zeitfresser im Maklerbüro).
+
+## 10.12.2026, 23:58
+- Erledigt: Recherche Thema 1 (Zeitfresser im Maklerbüro) in `docs/recherche/01-zeitfresser-maklerbuero.md`.
+- Hinweis: Viele Zeitangaben aus Branchenblogs sind Autorenschätzungen und so gekennzeichnet.
+- Push weiterhin nicht möglich (403), Kopie in `/mnt/project-files/jivo-business/` aktualisiert.
+- Als Nächstes: Thema 2 (onOffice).
