@@ -23,3 +23,10 @@ Push zu GitHub nicht möglich (403) → Stand liegt in `/mnt/project-files/jivo-
 - Erledigt: `docs/NAMEN.md` – 15 Vorschläge mit Bewertung, Prüf-Checkliste DPMA/EUIPO/Domain.
 - **Wichtiger Fund:** „JivoChat/JivoSite“ ist eine verbreitete Chat-Software mit deutscher Domain und eigenen Integrationen in Make und Zapier → hohes Verwechslungs-/Markenrisiko für „Jivo Automation“. Empfehlung: „Ablaufwerk“ oder „Klarlauf“ prüfen. „Taktwerk“ verworfen (Schweizer Softwarefirma gleichen Namens).
 - Als Nächstes: `docs/FAHRPLAN.md`.
+
+## 11.12.2026, 01:05 – Fahrplan, Block 4 abgeschlossen
+- Erledigt: `docs/FAHRPLAN.md` – 90 Tage (15.12.2026–14.03.2027) in 3 Phasen, 4–5 h/Woche, Prüfungsmodus, Wochenroutine, Risiken.
+- Annahme: Prüfungstermine unbekannt → Platzhalter im Fahrplan, Prüfungsmodus jederzeit aktivierbar.
+- **Block 4 ist abgeschlossen.** `PLAN.md` bewusst nicht angefasst (Block 3 arbeitet parallel daran); beim Zusammenführen die Block-4-Häkchen in `PLAN.md` setzen.
+- Zusammenführen: `git fetch /mnt/project-files/jivo-business/block4.bundle claude/block4-business` und mergen – Block 4 ändert nur `website/`, `docs/ANGEBOTE.md`, `docs/MARKETING.md`, `docs/NAMEN.md`, `docs/FAHRPLAN.md`, `LOGBUCH-BLOCK4.md` (keine Überschneidung mit `prototypen/`).
+- Als Nächstes (andere Sitzung): Block 5 `MORGEN.md` – dort den Namenskonflikt „Jivo“/JivoChat und die Nebentätigkeits-Klärung als Entscheidungen aufnehmen.
