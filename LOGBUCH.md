@@ -4,6 +4,8 @@ Zeiten in deutscher Zeit (MEZ).
 
 ## 10.12.2026, 23:57 – Start
 - Erledigt: Repository geprüft (nur README). `PLAN.md` und `LOGBUCH.md` angelegt, Ordner `docs/recherche/` vorbereitet.
-- Entscheidung: Gearbeitet wird auf dem Branch `claude/project-thread-bttv7o` statt direkt auf `main`, weil die Arbeitsumgebung Pushes nur auf diesen Branch erlaubt. Alles ist dort gesichert; zum Übernehmen später einfach in `main` mergen.
+- Entscheidung: Gearbeitet wird auf dem Branch `claude/project-thread-bttv7o` statt direkt auf `main`, weil die Arbeitsumgebung Pushes nur auf diesen Branch erlaubt.
+- Problem: Push zu GitHub schlägt fehl (403: „Claude doesn't have GitHub access to JustinIgl/jivo-business“). Die Claude-GitHub-App ist für das Repository offenbar nicht installiert bzw. GitHub nicht verbunden. Lesen klappt, Schreiben nicht.
+- Annahme/Umgehung: Ich committe lokal weiter und lege nach jedem Schritt eine vollständige Kopie samt Git-Bundle in den Projektordner `/mnt/project-files/jivo-business/` (bleibt erhalten). Für Justin morgen: GitHub unter https://claude.ai/connect-github verbinden bzw. die Claude-App auf dem Repo installieren, dann kann alles mit einem Push übernommen werden.
 - Entscheidung: Die Blöcke werden in getrennten Arbeitssitzungen erledigt (Block 1 zuerst). Jede Sitzung liest vorher dieses Logbuch.
 - Als Nächstes: Recherche Thema 1 (Zeitfresser im Maklerbüro).
