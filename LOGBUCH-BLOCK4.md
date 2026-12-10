@@ -13,3 +13,8 @@ Push zu GitHub nicht möglich (403) → Stand liegt in `/mnt/project-files/jivo-
   - Kein Tailwind, keine Google Fonts: Systemschrift, eigenes CSS → schnell und ohne Datenschutzthema.
   - Playwright nicht als Abhängigkeit (großer Download); Anleitung in README.
 - Als Nächstes: `docs/MARKETING.md`.
+
+## 11.12.2026, 00:45 – Marketing
+- Erledigt: `docs/MARKETING.md` – Positionierung (mit ehrlichen Schwächen), Zielgruppe, 3 Slogans, 4-Wochen-Plan LinkedIn + Instagram mit Textentwürfen, Google-Profil (Einzugsgebiet ohne Adresse, Beschreibung, Bewertungsregeln), Empfehlungsprozess mit Vorlagen, Fallstudien-Vorbereitung, Kennzahlen.
+- Entscheidungen: Slogan-Empfehlung „Weniger Hinterhertelefonieren. Mehr Zeit für Kunden.“; Beiträge zeigen nur Prototypen mit Beispieldaten; Kundenprojekt erst nach Freigabe; 1 Beitrag/Woche statt mehr (Zeitbudget).
+- Als Nächstes: `docs/NAMEN.md`.
