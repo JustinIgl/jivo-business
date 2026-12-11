@@ -10,6 +10,8 @@ import type { Befund, Objekt } from "../typen";
 export const GRUNDBUCH_MAX_MONATE = 3;
 /** Vorwarnzeit für ablaufende Energieausweise in Tagen. */
 export const ENERGIEAUSWEIS_VORWARNUNG_TAGE = 90;
+/** Ab diesem Tag gilt die GModG-Neufassung der §§ 79 ff.; die Ausnahme für Baudenkmäler entfällt. */
+export const DENKMAL_AUSNAHME_ENDET = "2027-01-01";
 /** Notar: Vertragsentwurf soll dem Verbraucher im Regelfall 2 Wochen vorher vorliegen (§ 17 Abs. 2a BeurkG). */
 export const NOTAR_ENTWURF_VORLAUF_TAGE = 14;
 
@@ -55,7 +57,40 @@ export function grundbuchRegel(o: Objekt, heute: IsoDatum): Befund[] {
 }
 
 export function energieausweisRegel(o: Objekt, heute: IsoDatum): Befund[] {
-  if (o.phase === "abgeschlossen" || o.denkmalschutz || o.energieausweisStatus === "nicht_erforderlich") return [];
+  if (o.phase === "abgeschlossen") return [];
+  if (o.denkmalschutz) {
+    // Ab 01.01.2027 entfällt laut Fachpresse die Ausnahme für Baudenkmäler (§ 79 Abs. 4 GEG a. F.).
+    const abStichtag = !istVor(heute, DENKMAL_AUSNAHME_ENDET);
+    if (!abStichtag) {
+      return [
+        {
+          regel: "FW-EA-DM",
+          objektId: o.id,
+          bereich: "pflichtangaben",
+          schwere: "info",
+          titel: "Baudenkmal: Ausnahme vom Energieausweis endet voraussichtlich am 01.01.2027",
+          begruendung:
+            "Das GModG übernimmt die Ausnahme für Baudenkmäler nach dem Wortlaut nicht mehr. Bis 31.12.2026 ist kein Ausweis nötig.",
+          naechsterSchritt: "Wenn das Objekt 2027 noch vermarktet wird: Energieausweis rechtzeitig mit dem Eigentümer klären.",
+          frist: DENKMAL_AUSNAHME_ENDET,
+        },
+      ];
+    }
+    if (o.energieausweisStatus === "nicht_erforderlich" || !o.energieausweis) {
+      return [
+        {
+          regel: "FW-EA-DM",
+          objektId: o.id,
+          bereich: "pflichtangaben",
+          schwere: "gelb",
+          titel: "Baudenkmal: Energieausweis seit 01.01.2027 voraussichtlich erforderlich",
+          begruendung: "Die Ausnahme für Baudenkmäler ist mit dem GModG entfallen (nach dem Wortlaut, noch nicht gerichtlich geklärt).",
+          naechsterSchritt: "Energieausweis beauftragen oder die Ausnahme rechtlich prüfen lassen.",
+        },
+      ];
+    }
+  }
+  if (o.energieausweisStatus === "nicht_erforderlich") return [];
   const imMarkt = o.veroeffentlicht || o.phase !== "aufnahme";
 
   if (o.energieausweisStatus === "fehlt" || o.energieausweisStatus === "beantragt") {
@@ -115,7 +150,9 @@ export function energieausweisRegel(o: Objekt, heute: IsoDatum): Befund[] {
         schwere: "gelb",
         titel: `Energieausweis läuft in ${rest} Tagen ab`,
         begruendung: `Gültig bis ${deutsch(ea.gueltigBis)}.`,
-        naechsterSchritt: "Mit dem Eigentümer klären, ob ein neuer Ausweis beauftragt wird.",
+        naechsterSchritt: istVor(ea.gueltigBis, DENKMAL_AUSNAHME_ENDET)
+          ? "Mit dem Eigentümer klären, ob ein neuer Ausweis beauftragt wird."
+          : "Mit dem Eigentümer klären, ob ein neuer Ausweis beauftragt wird. Ein ab 01.01.2027 ausgestellter Ausweis ist digital und bringt neue Pflichtangaben für die Anzeige (Primärenergie, Ausstellungsdatum).",
         frist: ea.gueltigBis,
       },
     ];

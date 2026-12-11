@@ -52,6 +52,12 @@ export interface Energieausweis {
   /** Baujahr laut Energieausweis */
   baujahr?: number;
   effizienzklasse?: Effizienzklasse;
+  /**
+   * Jahres-Primärenergie in kWh/(m²·a) bezogen auf die Nutzfläche.
+   * Pflichtangabe in Anzeigen für Ausweise, die ab 01.01.2027 ausgestellt sind (§ 87 GModG n. F.).
+   */
+  primaerenergieKwh?: number;
+  /** Ausstellungsdatum. Entscheidet, ob altes oder neues Recht für die Anzeige gilt. */
   ausgestelltAm: IsoDatum;
   gueltigBis: IsoDatum;
 }

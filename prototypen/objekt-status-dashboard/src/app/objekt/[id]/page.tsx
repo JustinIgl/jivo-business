@@ -6,7 +6,7 @@ import { adapter } from "@/lib/adapter";
 import { werteAus } from "@/lib/auswertung";
 import { PHASE_NAME, UNTERLAGEN_NAME } from "@/lib/bezeichnungen";
 import { deutsch, stichtag, tageZwischen } from "@/lib/datum";
-import { fehlendePflichtangaben, pflichtangabenText } from "@/lib/regeln/pflichtangaben";
+import { fehlendePflichtangaben, pflichtangabenText, rechtsstandFuer } from "@/lib/regeln/pflichtangaben";
 import { PFLICHT_UNTERLAGEN } from "@/lib/regeln/unterlagen";
 import { BEREICHE } from "@/lib/typen";
 
@@ -108,12 +108,23 @@ export default async function ObjektSeite({ params }: { params: Promise<{ id: st
 
           <section className="abschnitt">
             <h2>Energieausweis und Anzeige</h2>
-            {objekt.denkmalschutz && <p>Baudenkmal – kein Energieausweis erforderlich.</p>}
+            {objekt.denkmalschutz && !ea && <p>Baudenkmal – bis 31.12.2026 kein Energieausweis erforderlich.</p>}
             {!objekt.denkmalschutz && !ea && <p>Status: {objekt.energieausweisStatus.replace("_", " ")}</p>}
             {ea && (
               <dl className="daten">
                 <dt>Art</dt>
                 <dd>{ea.art === "bedarf" ? "Bedarfsausweis" : "Verbrauchsausweis"}</dd>
+                <dt>Ausgestellt</dt>
+                <dd>
+                  {deutsch(ea.ausgestelltAm)}
+                  {rechtsstandFuer(ea) === "neu" ? " (neues Recht ab 2027)" : " (Angaben nach altem § 87)"}
+                </dd>
+                {ea.primaerenergieKwh !== undefined && (
+                  <>
+                    <dt>Primärenergie</dt>
+                    <dd>{ea.primaerenergieKwh} kWh/(m²·a)</dd>
+                  </>
+                )}
                 <dt>Endenergie</dt>
                 <dd>
                   {ea.endenergieKwh ?? "–"} kWh/(m²·a)
@@ -121,7 +132,7 @@ export default async function ObjektSeite({ params }: { params: Promise<{ id: st
                 </dd>
                 <dt>Energieträger</dt>
                 <dd>{ea.energietraeger || "–"}</dd>
-                {objekt.gebaeude === "wohn" && (
+                {(objekt.gebaeude === "wohn" || rechtsstandFuer(ea) === "neu") && (
                   <>
                     <dt>Baujahr / Klasse</dt>
                     <dd>
@@ -135,7 +146,7 @@ export default async function ObjektSeite({ params }: { params: Promise<{ id: st
             )}
             {zeigeAnzeigentext && (
               <div className={`anzeigentext ${anzeigeVollstaendig ? "" : "unvollstaendig"}`}>
-                <div className="klein">Pflichtangaben für die Anzeige (§ 87 GEG/GModG):</div>
+                <div className="klein">Pflichtangaben für die Anzeige (§ 87 GModG):</div>
                 <p>{pflichtangabenText(ea!, objekt.gebaeude)}</p>
               </div>
             )}

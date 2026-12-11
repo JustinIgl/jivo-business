@@ -54,8 +54,19 @@ describe("Fristen-Wächter: Energieausweis", () => {
     const o = objekt({ phase: "aufnahme", veroeffentlicht: false, energieausweisStatus: "beantragt", energieausweis: undefined });
     expect(energieausweisRegel(o, HEUTE)[0].schwere).toBe("info");
   });
-  it("Baudenkmal braucht keinen Ausweis", () => {
-    expect(energieausweisRegel(objekt({ denkmalschutz: true, energieausweisStatus: "fehlt" }), HEUTE)).toHaveLength(0);
+  it("Baudenkmal vor 2027: nur Hinweis, dass die Ausnahme endet", () => {
+    const [b] = energieausweisRegel(objekt({ denkmalschutz: true, energieausweisStatus: "fehlt" }), HEUTE);
+    expect(b.regel).toBe("FW-EA-DM");
+    expect(b.schwere).toBe("info");
+  });
+  it("Baudenkmal ab 2027 ohne Ausweis → gelb", () => {
+    const o = objekt({ denkmalschutz: true, energieausweisStatus: "nicht_erforderlich", energieausweis: undefined });
+    const [b] = energieausweisRegel(o, "2027-01-02");
+    expect(b.schwere).toBe("gelb");
+  });
+  it("Ablauf nach Stichtag: Hinweis auf neue Pflichtangaben", () => {
+    const o = objekt({ energieausweis: { ...objekt().energieausweis!, gueltigBis: "2027-01-31" } });
+    expect(energieausweisRegel(o, HEUTE)[0].naechsterSchritt).toContain("Primärenergie");
   });
 });
 
