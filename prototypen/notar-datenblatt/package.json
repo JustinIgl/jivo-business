@@ -1,0 +1,26 @@
+{
+  "name": "notar-datenblatt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp: Notar-Datenblatt mit Pflichtfeld- und Plausibilitätsprüfung (nur Beispieldaten)",
+  "scripts": {
+    "dev": "next dev -p 3003",
+    "build": "next build",
+    "start": "next start -p 3003",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node ../werkzeuge/screenshots.mjs http://localhost:3003 screenshots /?vorgang=v-02 /?vorgang=v-01#reiter-datenblatt /?vorgang=v-01#reiter-mail"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9",
+    "vitest": "^5.1.2"
+  }
+}

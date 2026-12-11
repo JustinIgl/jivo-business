@@ -1,0 +1,113 @@
+{
+  "name": "ENTWURF – Eigentümer-Wochenbericht (Prototyp, nicht importiert)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": { "authenticationType": "noAuth" },
+      "mapper": {
+        "url": "https://api.onoffice.de/api/stable/api.php",
+        "method": "post",
+        "headers": [],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{\"token\":\"{{var.organization.ONOFFICE_TOKEN}}\",\"request\":{\"actions\":[{\"actionid\":\"urn:onoffice-de-ns:smart:2.5:smartml:action:read\",\"resourceid\":\"\",\"identifier\":\"\",\"resourcetype\":\"estate\",\"timestamp\":{{floor(timestamp)}},\"hmac_version\":\"2\",\"hmac\":\"{{sha256(floor(timestamp) + var.organization.ONOFFICE_TOKEN + \"estate\" + \"urn:onoffice-de-ns:smart:2.5:smartml:action:read\"; \"base64\"; var.organization.ONOFFICE_SECRET)}}\",\"parameters\":{\"data\":[\"Id\",\"objektnr_extern\",\"objekttitel\",\"kaufpreis\",\"veroeffentlichungsdatum\"],\"filter\":{\"status\":[{\"op\":\"=\",\"val\":1}],\"vermarktungsstatus\":[{\"op\":\"=\",\"val\":\"offen\"}]},\"listlimit\":100}}]}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": { "designer": { "x": 0, "y": 0, "name": "onOffice: aktive Objekte lesen" } }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": { "array": "{{1.data.response.results[1].data.records}}" },
+      "metadata": { "designer": { "x": 300, "y": 0, "name": "Je Objekt" } }
+    },
+    {
+      "id": 3,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": { "authenticationType": "noAuth" },
+      "mapper": {
+        "url": "https://api.onoffice.de/api/stable/api.php",
+        "method": "post",
+        "headers": [],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{\"token\":\"{{var.organization.ONOFFICE_TOKEN}}\",\"request\":{\"actions\":[{\"actionid\":\"urn:onoffice-de-ns:smart:2.5:smartml:action:read\",\"resourceid\":\"\",\"identifier\":\"\",\"resourcetype\":\"agentslog\",\"timestamp\":{{floor(timestamp)}},\"hmac_version\":\"2\",\"hmac\":\"{{sha256(floor(timestamp) + var.organization.ONOFFICE_TOKEN + \"agentslog\" + \"urn:onoffice-de-ns:smart:2.5:smartml:action:read\"; \"base64\"; var.organization.ONOFFICE_SECRET)}}\",\"parameters\":{\"estateid\":{{2.id}},\"data\":[\"Aktionsart\",\"Aktionstyp\",\"Datum\",\"Kanal\",\"Feedback\"],\"listlimit\":500}}]}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": { "designer": { "x": 600, "y": 0, "name": "onOffice: Aktivitäten des Objekts lesen" } }
+    },
+    {
+      "id": 4,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": { "authenticationType": "noAuth" },
+      "mapper": {
+        "url": "https://BERICHT-SERVICE.example.org/api/bericht",
+        "method": "post",
+        "headers": [{ "name": "x-bericht-schluessel", "value": "{{var.organization.BERICHT_SCHLUESSEL}}" }],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{\"objekt\":{{toString(2.objekt_gemappt)}},\"aktivitaeten\":{{toString(3.aktivitaeten_gemappt)}}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": { "designer": { "x": 900, "y": 0, "name": "Bericht erzeugen (Prototyp-Schnittstelle)" } }
+    },
+    {
+      "id": 5,
+      "module": "microsoft-email:createAMessage",
+      "version": 2,
+      "parameters": { "__IMTCONN__": null },
+      "filter": {
+        "name": "Nur ohne Personendaten-Warnung",
+        "conditions": [[{ "a": "{{join(4.data.warnungen; \" \")}}", "o": "text:notcontain:ci", "b": "Personendaten" }]]
+      },
+      "mapper": {
+        "toRecipients": [{ "address": "{{4.data.an.email}}", "name": "{{4.data.an.name}}" }],
+        "subject": "{{4.data.betreff}}",
+        "content": "{{4.data.html}}",
+        "contentType": "html"
+      },
+      "metadata": { "designer": { "x": 1200, "y": 0, "name": "Outlook: ENTWURF anlegen (kein Versand)" } }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": true,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": { "orphans": [] },
+    "zone": "eu1.make.com"
+  }
+}

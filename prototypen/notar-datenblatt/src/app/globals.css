@@ -1,0 +1,93 @@
+:root {
+  --blau: #16324f; --blau-hell: #e8eef5; --text: #1c2430; --grau: #5b6675; --linie: #dde3ea; --hinter: #f6f8fa;
+  --rot: #c62828; --rot-hell: #fdecea; --gelb: #8a5a00; --gelb-punkt: #f0b429; --gelb-hell: #fff7e0; --gruen: #2e7d32; --gruen-hell: #e8f5e9; --radius: 10px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--hinter); font-size: 15px; line-height: 1.45; }
+.kopf { background: var(--blau); color: #fff; }
+.kopf-innen { max-width: 1240px; margin: 0 auto; padding: 14px 16px; }
+.kopf-titel { font-weight: 700; font-size: 18px; }
+.kopf-unter { font-size: 12px; opacity: 0.8; }
+.demo-hinweis { background: #fff3cd; color: #6b5200; font-size: 12px; text-align: center; padding: 4px 8px; }
+.inhalt { max-width: 1240px; margin: 0 auto; padding: 16px; }
+.klein { font-size: 13px; color: var(--grau); }
+
+.werkzeugleiste { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.werkzeugleiste select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--linie); max-width: 100%; }
+.reiter { display: flex; gap: 6px; flex-wrap: wrap; }
+.reiter button { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--linie); background: #fff; cursor: pointer; }
+.reiter button.aktiv { background: var(--blau); color: #fff; border-color: var(--blau); }
+
+.layout { display: grid; gap: 12px; }
+@media (min-width: 1000px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; }
+  .pruefliste { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; }
+}
+/* Auf dem Handy steht die Prüfliste oben */
+@media (max-width: 999px) { .pruefliste { order: -1; } }
+
+.karte { background: #fff; border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+.karte h2 { font-size: 17px; margin: 0 0 10px; }
+.karte-kopf { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.karte-kopf h2 { margin: 0; }
+.raster { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 640px) { .raster { grid-template-columns: repeat(3, minmax(0, 1fr)); } .feld.breit { grid-column: span 2; } }
+.unterteil { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--linie); }
+.teilgruppe { display: contents; }
+.feld label { display: block; font-size: 12px; color: var(--grau); margin-bottom: 3px; }
+.feld input, .feld select, .feld textarea { width: 100%; font: inherit; padding: 7px 9px; border: 1px solid var(--linie); border-radius: 8px; background: #fff; }
+.feld.haken label { display: flex; gap: 8px; align-items: center; font-size: 14px; color: var(--text); padding-top: 18px; }
+.feld.haken input { width: auto; }
+.feld.fehler input, .feld.fehler select { border-color: var(--rot); background: var(--rot-hell); }
+.feld.warnung input, .feld.warnung select { border-color: var(--gelb-punkt); background: var(--gelb-hell); }
+.feld-meldung { font-size: 12px; margin-top: 3px; }
+.feld-meldung.fehler { color: var(--rot); }
+.feld-meldung.warnung { color: var(--gelb); }
+.klein-knopf { font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--blau); background: #fff; color: var(--blau); cursor: pointer; margin-top: 10px; }
+.karte-kopf .klein-knopf { margin-top: 0; }
+.hinzufuegen { margin: 0 0 12px; }
+
+.pruefliste { background: #fff; border-radius: var(--radius); padding: 12px; }
+.pruefliste .status { font-weight: 700; padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; }
+.status.rot { background: var(--rot-hell); color: var(--rot); }
+.status.gelb { background: var(--gelb-hell); color: var(--gelb); }
+.status.gruen { background: var(--gruen-hell); color: var(--gruen); }
+.frist-box { display: flex; flex-direction: column; font-size: 13px; background: var(--blau-hell); border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+.pruefliste ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pruefliste li button { all: unset; display: block; cursor: pointer; font-size: 13px; padding: 6px 8px; border-radius: 8px; border-left: 4px solid var(--linie); }
+.pruefliste li.fehler button { border-left-color: var(--rot); }
+.pruefliste li.warnung button { border-left-color: var(--gelb-punkt); }
+.pruefliste li.hinweis button { border-left-color: var(--blau); }
+.pruefliste li button:hover { background: var(--hinter); }
+.marke { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; padding: 1px 6px; border-radius: 999px; margin-right: 4px; }
+.marke.fehler { background: var(--rot-hell); color: var(--rot); }
+.marke.warnung { background: var(--gelb-hell); color: var(--gelb); }
+.marke.hinweis { background: var(--blau-hell); color: var(--blau); }
+
+.datenblatt .abschnitt { margin-top: 14px; }
+.datenblatt h3 { font-size: 14px; margin: 0 0 6px; padding: 6px 8px; background: var(--blau-hell); border-radius: 6px; }
+.datenblatt table { width: 100%; border-collapse: collapse; }
+.datenblatt th { text-align: left; font-weight: 500; color: var(--grau); width: 34%; vertical-align: top; padding: 4px 8px; font-size: 13px; }
+.datenblatt td { padding: 4px 8px; vertical-align: top; overflow-wrap: anywhere; }
+.datenblatt td.fehlt { color: var(--rot); }
+.datenblatt tr + tr th, .datenblatt tr + tr td { border-top: 1px solid var(--linie); }
+.kopfdaten { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0 0 10px; }
+.kopfdaten dt { color: var(--grau); font-size: 13px; }
+.kopfdaten dd { margin: 0; overflow-wrap: anywhere; }
+.mailtext { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; background: var(--hinter); padding: 12px; border-radius: 8px; margin: 0 0 8px; }
+.nur-drucken { display: none; }
+
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .kopf, .werkzeugleiste, .pruefliste, .nicht-drucken { display: none !important; }
+  .nur-drucken { display: block; font-size: 16pt; margin: 0 0 4px; }
+  .inhalt { padding: 0; max-width: none; }
+  .layout { display: block; }
+  .karte { padding: 0; }
+  .datenblatt .abschnitt { break-inside: avoid; }
+}
+.feld.haken.warnung label { color: var(--gelb); font-weight: 600; }
+.feld.haken.fehler label { color: var(--rot); font-weight: 600; }
+.werkzeugleiste label { display: flex; gap: 6px; align-items: center; min-width: 0; max-width: 100%; }
+.werkzeugleiste select { min-width: 0; flex: 1; }
