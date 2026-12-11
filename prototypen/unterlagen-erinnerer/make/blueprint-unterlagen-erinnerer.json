@@ -1,0 +1,153 @@
+{
+  "name": "ENTWURF – Unterlagen-Erinnerer werktags (Prototyp, nicht importiert)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "google-sheets:filterRows",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": null
+      },
+      "mapper": {
+        "spreadsheetId": "TABELLE_ID",
+        "sheetId": "Tabelle1",
+        "includesHeaders": true,
+        "valueRenderOption": "FORMATTED_VALUE",
+        "dateTimeRenderOption": "FORMATTED_STRING",
+        "limit": 500
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Tabelle: Mandanten-Status lesen"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 1
+      },
+      "mapper": {
+        "zeilen": "{{1}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Zeilen sammeln"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": {
+        "authenticationType": "noAuth"
+      },
+      "mapper": {
+        "url": "https://ERINNERER-SERVICE.example.org/api/erinnerungen",
+        "method": "post",
+        "headers": [
+          {
+            "name": "x-erinnerer-schluessel",
+            "value": "{{var.organization.ERINNERER_SCHLUESSEL}}"
+          }
+        ],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{\"mandanten\":{{toString(2.mandanten_gemappt)}}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Erinnerer-Service: fällige Nachrichten"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{3.data.liste}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0,
+          "name": "Je Mandant"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "microsoft-email:createAMessage",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": null
+      },
+      "filter": {
+        "name": "Nur Mails (Anrufe gehen als Aufgabe an die Sachbearbeitung)",
+        "conditions": [
+          [
+            {
+              "a": "{{4.nachricht.art}}",
+              "o": "text:equal",
+              "b": "mail"
+            }
+          ]
+        ]
+      },
+      "mapper": {
+        "toRecipients": [
+          {
+            "address": "{{4.an}}"
+          }
+        ],
+        "subject": "{{4.nachricht.betreff}}",
+        "content": "{{4.nachricht.text}}",
+        "contentType": "text"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0,
+          "name": "Outlook: ENTWURF im Kanzlei-Postfach"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": true,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "eu1.make.com"
+  }
+}

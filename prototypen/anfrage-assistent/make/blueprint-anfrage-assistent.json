@@ -1,0 +1,215 @@
+{
+  "name": "ENTWURF – Anfrage-Assistent (Prototyp, nicht importiert)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": null,
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Webhook: Formular der Webseite"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": {
+        "authenticationType": "noAuth"
+      },
+      "mapper": {
+        "url": "https://ANFRAGE-SERVICE.example.org/api/anfrage",
+        "method": "post",
+        "headers": [
+          {
+            "name": "x-anfrage-schluessel",
+            "value": "{{var.organization.ANFRAGE_SCHLUESSEL}}"
+          }
+        ],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{{toString(1)}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Anfrage-Assistent: einordnen"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "mapper": null,
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Je nach Einordnung"
+        }
+      },
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 4,
+              "module": "http:MakeRequest",
+              "version": 4,
+              "parameters": {
+                "authenticationType": "noAuth"
+              },
+              "filter": {
+                "name": "Nur Notfälle",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{2.data.kategorie}}",
+                      "o": "text:equal",
+                      "b": "notfall"
+                    }
+                  ]
+                ]
+              },
+              "mapper": {
+                "url": "{{var.organization.ALARM_WEBHOOK_URL}}",
+                "method": "post",
+                "headers": [
+                  {
+                    "name": "x-alarm-schluessel",
+                    "value": "{{var.organization.ALARM_SCHLUESSEL}}"
+                  }
+                ],
+                "queryParameters": [],
+                "contentType": "json",
+                "inputMethod": "jsonString",
+                "jsonStringBodyContent": "{\"text\":\"NOTFALL: {{2.data.intern}}\"}",
+                "parseResponse": true,
+                "stopOnHttpError": true,
+                "timeout": 40,
+                "allowRedirects": true,
+                "shareCookies": false,
+                "requestCompressedContent": true
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": -200,
+                  "name": "Notfall: Sofort-Nachricht an Bereitschaft"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 5,
+              "module": "microsoft-email:createAMessage",
+              "version": 2,
+              "parameters": {
+                "__IMTCONN__": null
+              },
+              "filter": {
+                "name": "Nicht Spam",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{2.data.kategorie}}",
+                      "o": "text:notequal",
+                      "b": "spam"
+                    }
+                  ]
+                ]
+              },
+              "mapper": {
+                "toRecipients": [
+                  {
+                    "address": "{{1.email}}"
+                  }
+                ],
+                "subject": "{{2.data.antwort.betreff}}",
+                "content": "{{2.data.antwort.text}}",
+                "contentType": "text"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": 0,
+                  "name": "Outlook: Antwort als ENTWURF"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 6,
+              "module": "google-sheets:addRow",
+              "version": 2,
+              "parameters": {
+                "__IMTCONN__": null
+              },
+              "mapper": {
+                "spreadsheetId": "TABELLE_ID",
+                "sheetId": "Anfragen",
+                "includesHeaders": true,
+                "insertDataOption": "INSERT_ROWS",
+                "valueInputOption": "USER_ENTERED",
+                "values": {
+                  "0": "{{1.eingang}}",
+                  "1": "{{2.data.kategorie}}",
+                  "2": "{{2.data.prioritaet}}",
+                  "3": "{{2.data.intern}}"
+                }
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": 200,
+                  "name": "Tabelle: Anfrage protokollieren"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": true,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "eu1.make.com"
+  }
+}

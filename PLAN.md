@@ -37,5 +37,10 @@ Stand: 10.12.2026, erstellt zu Beginn der Arbeit. Ziel: BEG Immobilien weitere A
 - [x] Blöcke 1–4 auf `claude/nacht-gesamt` zusammengeführt, Tests geprüft
 - [x] Erledigtes, 5 Erkenntnisse, Top-Ideen, was zuerst anschauen, Entscheidungen, offene Fragen
 
+## Block 6 – Weitere verkaufbare Automationen – ERLEDIGT 11.12.2026
+- [x] Recherche `docs/recherche/06-weitere-maerkte-und-pakete.md` (Handwerk, Steuerbüros, E-Rechnung, Bewertungen, mit Quellen)
+- [x] 5 Prototypen: `anfrage-assistent`, `angebots-nachfass`, `bewertungs-kit`, `unterlagen-erinnerer`, `e-rechnung-check` (130 Tests, Screenshots, 4 Make-Blueprint-Entwürfe)
+- [x] Vorstellung mit Preisen und Empfehlung: `docs/NEUE-PROTOTYPEN.md`; Paketpreise in `docs/ANGEBOTE.md` Abschnitt 2a
+
 ## Feste Grenzen
 Nichts veröffentlichen/deployen/posten/versenden · keine Konten, Käufe, Domains · keine echten Zugangs-, Kunden- oder Personendaten · Repository „unterlagen-scan“ nicht anfassen · keine BEG-Inhalte in Webseite/Marketing · nichts kopieren, was die Lizenz nicht erlaubt.

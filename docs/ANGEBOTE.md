@@ -63,6 +63,21 @@ Stand: 11.12.2026 (Nachtschicht, Block 4). Grundlage: `docs/recherche/03-wettbew
 ### Startangebot für die ersten 3 Kunden (Vorschlag)
 - Prozess-Check für **190 €** statt 390 € gegen die Zusage, bei Zufriedenheit eine Fallstudie (anonym oder mit Namen) und eine Google-Bewertung zu prüfen. **Wichtig:** Die Bewertung selbst darf nicht an einen Rabatt gekoppelt sein (Google-Richtlinie) – der Rabatt gilt für die Fallstudie/Referenz, die Bewertung wird nur unverbindlich erbeten.
 
+## 2a. Fertige Pakete aus den Prototypen (11.12.2026)
+
+Festpreise für die paketfähigen Automationen aus `docs/NEUE-PROTOTYPEN.md`. Sie passen in die Größen S/M/L oben; durch die fertigen Prototypen sinkt der Aufwand ab dem zweiten Kunden deutlich (höhere Marge statt niedrigerer Preis).
+
+| Paket | Größe | Einrichtung | Betreuung | Aufwand (erster / weitere Kunden) |
+|---|---|---|---|---|
+| Anfrage-Assistent | M | 990 € | 49 €/Monat | 12 h / 6–8 h |
+| Angebots-Nachfass | M | 990 € | 49 €/Monat | 12 h / 6 h |
+| Bewertungs-Kit | S | 490 € | optional 49 €/Monat | 4–6 h |
+| Unterlagen-Erinnerer (Steuerbüro) | L | 1.900 € | 99 €/Monat in der Saison | 25 h / 10–12 h |
+| E-Rechnung bereit (nach kostenlosem Check) | S | 490 € | – | 4–6 h |
+| **Bündel Auftrags-Strecke Handwerk** (Anfrage + Nachfass + Bewertung) | – | **1.990 €** statt 2.470 € | 99 €/Monat | 22 h / 15 h |
+
+Pilotpreise gegen Fallstudie (je höchstens 2 Kunden): Bündel 1.490 €, Unterlagen-Erinnerer 950 €. Vorschlag – Justin entscheidet.
+
 ## 3. Umsatzsteuer und Formales
 - Bei **Kleinunternehmerregelung** (§ 19 UStG): Preise sind Endpreise, auf der Rechnung Hinweis „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“ Für Geschäftskunden (Makler) ist das neutral bis leicht vorteilhaft, da sie ohnehin Vorsteuer ziehen würden – praktisch kein Wettbewerbsnachteil.
 - Bei Regelbesteuerung: Preise zzgl. 19 % USt.

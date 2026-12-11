@@ -1,0 +1,141 @@
+{
+  "name": "ENTWURF – Angebots-Nachfass täglich (Prototyp, nicht importiert)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "google-sheets:filterRows",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": null
+      },
+      "mapper": {
+        "spreadsheetId": "TABELLE_ID",
+        "sheetId": "Tabelle1",
+        "includesHeaders": true,
+        "valueRenderOption": "FORMATTED_VALUE",
+        "dateTimeRenderOption": "FORMATTED_STRING",
+        "limit": 500
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Tabelle: offene Angebote lesen"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 1
+      },
+      "mapper": {
+        "zeilen": "{{1}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Zeilen sammeln"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": {
+        "authenticationType": "noAuth"
+      },
+      "mapper": {
+        "url": "https://NACHFASS-SERVICE.example.org/api/heute",
+        "method": "post",
+        "headers": [
+          {
+            "name": "x-nachfass-schluessel",
+            "value": "{{var.organization.NACHFASS_SCHLUESSEL}}"
+          }
+        ],
+        "queryParameters": [],
+        "contentType": "json",
+        "inputMethod": "jsonString",
+        "jsonStringBodyContent": "{\"angebote\":{{toString(2.angebote_gemappt)}}}",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": 40,
+        "allowRedirects": true,
+        "shareCookies": false,
+        "requestCompressedContent": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Nachfass-Service: Heute-Liste"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{3.data.aufgaben}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0,
+          "name": "Je Aufgabe"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "microsoft-email:createAMessage",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": null
+      },
+      "mapper": {
+        "toRecipients": [
+          {
+            "address": "{{if(4.entwurf.art = \"mail\"; 4.kunde.email; var.organization.TEAM_EMAIL)}}"
+          }
+        ],
+        "subject": "{{4.entwurf.betreff}}",
+        "content": "{{4.entwurf.text}}",
+        "contentType": "text"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0,
+          "name": "Outlook: ENTWURF (Mail) bzw. Aufgabe (Anruf/Notiz)"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": true,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "eu1.make.com"
+  }
+}

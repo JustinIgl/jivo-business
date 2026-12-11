@@ -1,0 +1,28 @@
+{
+  "name": "bewertungs-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp: Bewertungs-Kit – rechtssicher mehr Google-Bewertungen (nur Beispieldaten)",
+  "scripts": {
+    "dev": "next dev -p 3006",
+    "build": "next build",
+    "start": "next start -p 3006",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node ../werkzeuge/screenshots.mjs http://localhost:3006 screenshots / /karte /antworten"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9",
+    "vitest": "^5.1.2"
+  }
+}
