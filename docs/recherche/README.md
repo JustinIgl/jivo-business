@@ -9,6 +9,7 @@ Stand: 10.12.2026. Jede Datei enthält Kurzfazit, Details und Quellen mit Abrufd
 | 3 | [03-wettbewerber.md](03-wettbewerber.md) | Agenturen, Marketplace-Tools, KI-Tools, Preise, Positionierungslücke |
 | 4 | [04-marketing-b2b.md](04-marketing-b2b.md) | Webseite, LinkedIn, Instagram, Google-Profil, Empfehlungen, Fallstudien |
 | 5 | [05-rechtliches.md](05-rechtliches.md) | Gewerbe, Kleinunternehmer, Impressum/Datenschutz, AVV, KI-Verordnung, Haftung (keine Rechtsberatung) |
+| 6 | [06-weitere-maerkte-und-pakete.md](06-weitere-maerkte-und-pakete.md) | Was sich schnell und wiederholt verkaufen lässt: Handwerk, Steuerbüros, E-Rechnung, Bewertungen (11.12.2026) |
 
 ## Die wichtigsten Erkenntnisse quer über alle Themen
 

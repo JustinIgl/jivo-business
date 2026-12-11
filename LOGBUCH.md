@@ -118,3 +118,12 @@ Zeiten in deutscher Zeit (MEZ).
 - **Entscheidungen vorbereitet:** `docs/ENTSCHEIDUNGEN.md` (7 Entscheidungen mit Empfehlung und der Stelle, die danach geändert wird), Vorlagen in `docs/vorlagen/` (Nebentätigkeits-Anzeige, Fragen an BEG zu onOffice/AVV, AV-Vertrag-Gerüst).
 - Webseite: Umsatzsteuer-Hinweis hängt jetzt an einem Schalter `kleinunternehmer` in `website/lib/inhalte.ts` (offen = Platzhalter). 24 Tests (vorher 20).
 - Nichts veröffentlicht, versendet oder deployt; nur erfundene Daten; `unterlagen-scan` nicht angefasst.
+
+## 11.12.2026, 10:40 MEZ – Block 6: weitere verkaufbare Automationen
+- Auftrag: gründlich recherchieren, was sich schnell und wiederholt verkaufen lässt (Makler und andere kleine Firmen), die besten 3–5 als Prototypen bauen, Preise und Empfehlung. Branch `claude/project-thread-f6goss` auf `claude/project-thread-20uyvk`.
+- Recherche: `docs/recherche/06-weitere-maerkte-und-pakete.md`. Wichtigste Funde: Antwortquoten im Handwerk (Aroundhome: Dachdecker 37 von 100), Angebote werden selten nachgefasst, Bewertungsbitten per Mail nur mit Einwilligung (BGH VI ZR 225/17), Personalmangel in Steuerkanzleien (STAX 2024), E-Rechnungs-Ausstellungspflicht ab 01.01.2027 (> 800.000 €) bzw. 2028.
+- Entscheidung: 5 Prototypen statt 3, weil drei davon eine zusammenhängende „Auftrags-Strecke Handwerk“ bilden und der E-Rechnungs-Check kaum Bauzeit kostet. Praxen, KI-Telefon, Mahnwesen, E-Rechnungs-Viewer bewusst nicht gebaut (Begründung in der Recherche).
+- Gebaut: `anfrage-assistent` (34 Tests), `angebots-nachfass` (32), `bewertungs-kit` (25), `unterlagen-erinnerer` (21), `e-rechnung-check` (18). Alle mit `tsc` und `next build` fehlerfrei, Screenshots 390 px + Desktop, Schnittstellen per `curl` geprüft. Make-Blueprint-Entwürfe für 4 Prototypen; Struktur gegen das Make-Schema geprüft (Anfrage-Assistent), nichts importiert.
+- Annahmen: Stichtag Demo 11.12.2026 (Steuerbüro: 15.02.2027, mitten in der Saison); Feiertage noch nicht berücksichtigt; Preise als Vorschlag im Rahmen von ANGEBOTE.md.
+- Vorstellung und Empfehlung: `docs/NEUE-PROTOTYPEN.md` (zuerst BEG: Makler-Variante Anfrage-Assistent + Bewertungs-Kit; vor Weihnachten ein Steuerbüro; im Januar zwei Handwerksbetriebe mit E-Rechnungs-Check als Einstieg).
+- Nichts veröffentlicht, versendet oder deployt; nur erfundene Daten; `unterlagen-scan` nicht angefasst.

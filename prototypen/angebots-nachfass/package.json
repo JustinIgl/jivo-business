@@ -1,0 +1,26 @@
+{
+  "name": "angebots-nachfass",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp: Angebots-Nachfass-Automat – Heute-Liste, Entwürfe, Auftragsquote (nur Beispieldaten)",
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start -p 3005",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node ../werkzeuge/screenshots.mjs http://localhost:3005 screenshots / /angebot/ang-03 /auswertung"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9",
+    "vitest": "^5.1.2"
+  }
+}

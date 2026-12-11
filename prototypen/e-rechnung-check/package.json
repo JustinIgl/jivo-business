@@ -1,0 +1,26 @@
+{
+  "name": "e-rechnung-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp: E-Rechnungs-Check – Betroffenheit, Stichtag und To-dos in 2 Minuten (nur Beispieldaten)",
+  "scripts": {
+    "dev": "next dev -p 3008",
+    "build": "next build",
+    "start": "next start -p 3008",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node ../werkzeuge/screenshots.mjs http://localhost:3008 screenshots / /?beispiel=kleinunternehmer"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9",
+    "vitest": "^5.1.2"
+  }
+}
