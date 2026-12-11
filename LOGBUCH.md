@@ -110,3 +110,11 @@ Zeiten in deutscher Zeit (MEZ).
 - Hinweis zu Zeiten: Die Threads liefen teils parallel; Uhrzeiten früherer Einträge stammen aus den jeweiligen Sitzungen.
 - Ablage: `/mnt/project-files/jivo-business/gesamt/` und `gesamt.bundle`, `MORGEN.md` zusätzlich direkt in `/mnt/project-files/jivo-business/`.
 - **Alle 5 Blöcke sind abgeschlossen.**
+
+## 11.12.2026, 09:45 – Fortsetzung nach MORGEN.md
+- Push von `claude/nacht-gesamt` erneut versucht: weiter **403** (Claude-GitHub-App fehlt für `JustinIgl/jivo-business`). Arbeit auf Branch `claude/project-thread-20uyvk` (basiert auf `claude/nacht-gesamt`).
+- **GModG ab 01.01.2027 eingearbeitet** (`prototypen/objekt-status-dashboard`): Regelsatz je Energieausweis nach Ausstellungsdatum (alt/neu), neue Pflichtangaben (Primärenergie, Ausstellungsdatum, Baujahr und Klasse auch bei Nichtwohngebäuden), neue Regeln `PA-ART`, `PA-PE`, `FW-EA-DM` (Baudenkmal-Ausnahme endet), Hinweis bei Ausweis-Ablauf ab 2027. Quellen im README des Prototyps. 66 Tests (vorher 54), `tsc` und `next build` fehlerfrei, Screenshots neu.
+- Annahme: Die Neufassung von § 87 war in frei zugänglichen Quellen nur auszugsweise lesbar; die Regeln stützen sich auf übereinstimmende Fachbeiträge (Haufe, Haus & Grund, energieausweis.de). Vor Echtbetrieb gegen BGBl. 2026 I Nr. 226 und das amtliche Muster prüfen.
+- **Entscheidungen vorbereitet:** `docs/ENTSCHEIDUNGEN.md` (7 Entscheidungen mit Empfehlung und der Stelle, die danach geändert wird), Vorlagen in `docs/vorlagen/` (Nebentätigkeits-Anzeige, Fragen an BEG zu onOffice/AVV, AV-Vertrag-Gerüst).
+- Webseite: Umsatzsteuer-Hinweis hängt jetzt an einem Schalter `kleinunternehmer` in `website/lib/inhalte.ts` (offen = Platzhalter). 24 Tests (vorher 20).
+- Nichts veröffentlicht, versendet oder deployt; nur erfundene Daten; `unterlagen-scan` nicht angefasst.

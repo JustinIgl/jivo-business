@@ -99,9 +99,21 @@ export const leistungen: Leistung[] = [
   },
 ];
 
+/**
+ * Offene Entscheidung von Justin (siehe docs/ENTSCHEIDUNGEN.md):
+ * null = noch offen (Platzhalter bleibt sichtbar), true = Kleinunternehmer (§ 19 UStG), false = Regelbesteuerung.
+ */
+export const kleinunternehmer: boolean | null = null;
+
+export function umsatzsteuerHinweis(ku: boolean | null): string {
+  if (ku === true) return "Alle Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.";
+  if (ku === false) return "Alle Preise netto zzgl. gesetzlicher Umsatzsteuer (derzeit 19 %).";
+  return "Alle Preise netto. [Hinweis zur Umsatzsteuer ergänzen, sobald die Entscheidung zur Kleinunternehmerregelung getroffen ist.]";
+}
+
 export const preisHinweis =
-  "Alle Preise netto. [Hinweis zur Umsatzsteuer ergänzen, sobald die Entscheidung zur Kleinunternehmerregelung getroffen ist.] " +
-  "Laufende Kosten für Werkzeuge (z. B. Make, KI-Dienste, Hosting) trägt der Kunde direkt oder sie werden transparent weitergegeben.";
+  umsatzsteuerHinweis(kleinunternehmer) +
+  " Laufende Kosten für Werkzeuge (z. B. Make, KI-Dienste, Hosting) trägt der Kunde direkt oder sie werden transparent weitergegeben.";
 
 export const ablauf = [
   {

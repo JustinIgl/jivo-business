@@ -1,5 +1,7 @@
 # MORGEN – Was in der Nacht passiert ist
 
+> **Update 11.12.2026 vormittags:** Pflichtangaben-Regeln sind auf den Rechtsstand ab 01.01.2027 (GModG) umgestellt, alle offenen Entscheidungen stehen mit Empfehlung in **`docs/ENTSCHEIDUNGEN.md`**, Vorlagen in `docs/vorlagen/`. Aktueller Branch: `claude/project-thread-20uyvk` (auf `claude/nacht-gesamt`). Tests jetzt 159/159 grün (Objekt-Status 66, Webseite 24). Push weiter 403.
+
 Stand: 11.12.2026, ca. 00:50 MEZ. Alles liegt auf dem Branch **`claude/nacht-gesamt`** (Blöcke 1–5 zusammengeführt). Weil der Push zu GitHub gescheitert ist, liegt der Stand zusätzlich unter `/mnt/project-files/jivo-business/gesamt/` und als `gesamt.bundle` (siehe „Als Erstes“).
 
 ## Erledigt
@@ -58,7 +60,7 @@ Als Produkt für viele Makler empfohlen: Prozess-Check als Türöffner → Bewer
 
 - **Welche onOffice-Version und Module hat BEG?** Ohne „enterprise all-in“ gibt es keinen Prozessmanager und keine API; davon hängen fast alle Ideen ab.
 - **AV-Vertrag mit BEG:** Ist schon einer abgeschlossen? Für den Unterlagen-Scan und jede weitere Automatisierung ist er nötig.
-- **GEG heißt jetzt Gebäudemodernisierungsgesetz (GModG):** Laut Recherche der Nacht seit 29.07.2026 umbenannt, § 87 inhaltlich gleich. Zum **01.01.2027** sind Änderungen bei Energieausweisen angekündigt. Die Pflichtangaben-Regeln im Objekt-Status-Prototyp (`src/lib/regeln/pflichtangaben.ts`) müssen deshalb vor dem Echtbetrieb gegen den dann gültigen Gesetzestext geprüft werden.
+- ~~GEG/GModG ab 01.01.2027~~ **Erledigt am 11.12. vormittags:** Regeln im Objekt-Status-Prototyp richten sich jetzt nach dem Ausstellungsdatum des Ausweises (alt/neu), Quellen im README des Prototyps. Offen bleibt nur die Prüfung gegen den BGBl.-Volltext und das amtliche Ausweis-Muster (war am 24.11.2026 noch Entwurf).
 - **Annahmen über BEG** (2–5 Personen, ca. 10 aktive Objekte, ca. 60 Anfragen pro Monat) sind geschätzt. Der Prozess-Check-Fragenkatalog in `docs/ANGEBOTE.md` hilft, sie mit BEG zu bestätigen.
 - **onOffice-Feldnamen im Make-Blueprint** sind Annahmen und erst mit echtem API-Zugang prüfbar.
 - **IHK-Prüfungstermine** fehlen im Fahrplan (Platzhalter in `docs/FAHRPLAN.md`).
